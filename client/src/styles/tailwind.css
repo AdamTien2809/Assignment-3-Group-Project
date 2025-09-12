@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    @apply bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-50 text-slate-900 font-sans;
+    min-height: 100vh;
+  }
+  
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  /* Modern Card Design */
+  .card { 
+    @apply bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl border border-white/20 p-8;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+  
+  .card-glass {
+    @apply bg-white/60 backdrop-blur-md rounded-2xl border border-white/30 shadow-lg;
+  }
+  
+  /* Modern Button Styles */
+  .btn { 
+    @apply px-8 py-4 rounded-2xl font-bold text-white bg-gradient-to-r from-purple-600 to-indigo-600 
+           hover:from-purple-700 hover:to-indigo-700 focus:outline-none focus:ring-4 focus:ring-purple-300 
+           active:scale-[0.95] transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary { 
+    @apply px-6 py-3 rounded-xl font-semibold bg-white/80 text-slate-700 border border-slate-200
+           hover:bg-white hover:border-slate-300 focus:outline-none focus:ring-4 focus:ring-slate-300 
+           active:scale-[0.98] transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-ghost {
+    @apply px-6 py-3 rounded-xl font-semibold text-slate-600 hover:bg-white/50 
+           focus:outline-none focus:ring-4 focus:ring-slate-300 transition-all duration-200;
+  }
+  
+  /* Input Styles */
+  .input {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-200 bg-white/80 backdrop-blur-sm
+           focus:outline-none focus:ring-4 focus:ring-purple-300 focus:border-purple-500
+           transition-all duration-200 placeholder-slate-400;
+  }
+  
+  /* Game Timer */
+  .timer {
+    @apply text-4xl font-bold bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent;
+  }
+  
+  .timer-warning {
+    @apply text-red-500 animate-pulse;
+  }
+  
+  /* Player Cards */
+  .player-card {
+    @apply bg-gradient-to-r from-white to-purple-50 rounded-2xl p-4 border border-purple-100
+           shadow-md hover:shadow-lg transition-all duration-200;
+  }
+  
+  .player-card-host {
+    @apply bg-gradient-to-r from-yellow-50 to-orange-50 border-yellow-200 ring-2 ring-yellow-300;
+  }
+  
+  /* Score Display */
+  .score-display {
+    @apply text-3xl font-bold bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent;
+  }
+  
+  /* Game Progress */
+  .progress-bar {
+    @apply w-full bg-slate-200 rounded-full h-3 overflow-hidden;
+  }
+  
+  .progress-fill {
+    @apply h-full bg-gradient-to-r from-purple-500 to-indigo-500 rounded-full transition-all duration-500;
+  }
+  
+  /* Confetti Container */
+  .confetti-container {
+    @apply fixed inset-0 pointer-events-none z-50;
+  }
+  
+  /* Demo Mode Ribbon */
+  .demo-ribbon {
+    @apply fixed top-4 right-4 bg-gradient-to-r from-orange-500 to-red-500 text-white px-4 py-2 
+           rounded-full text-sm font-bold shadow-lg z-40 animate-pulse;
+  }
+}
+
+

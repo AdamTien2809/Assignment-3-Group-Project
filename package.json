@@ -1,0 +1,14 @@
+{
+  "name": "mini-multiplayer-party-game-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mini Multiplayer Party Game - Monorepo (server + client)",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "npm --prefix server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
